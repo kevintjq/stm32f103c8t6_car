@@ -1,0 +1,19 @@
+# Generated build output
+/Debug/
+/Release/
+/build/
+**/Debug/
+**/Release/
+**/Objects/
+**/Listings/
+
+# Keil local IDE state
+*.uvguix.*
+*.uvoptx
+
+# Local editor and temporary files
+.vscode/
+.idea/
+*.bak
+*.tmp
+*.log
