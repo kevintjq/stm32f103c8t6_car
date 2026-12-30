@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 350" width="1120" height="350" role="img" aria-labelledby="title">
+<title id="title">Differential drive wheel speed control</title>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#202329"/></marker></defs>
+<rect width="1120" height="350" fill="white"/>
+<rect x="300" y="15" width="520" height="320" rx="16" fill="#f4f5f6" stroke="#c5c8cc"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#202329">
+<text x="140" y="49" font-size="17" font-weight="600" fill="#202329">HOST</text>
+<text x="560" y="49" font-size="22" font-weight="600" fill="#202329">STM32F103C8T6   /   FreeRTOS</text>
+<text x="980" y="49" font-size="17" font-weight="600" fill="#202329">DRIVE BASE</text>
+<rect x="20" y="77" width="240" height="84" rx="9" fill="white" stroke="#202329" stroke-width="1.6"/>
+<text x="140" y="115" font-size="21" font-weight="600" fill="#202329">Wheel commands</text>
+<text x="140" y="142" font-size="17" font-weight="400" fill="#454950">8 ASCII digits</text>
+<rect x="325" y="77" width="215" height="84" rx="9" fill="white" stroke="#202329" stroke-width="1.6"/>
+<text x="432" y="115" font-size="21" font-weight="600" fill="#202329">Frame decoder</text>
+<text x="432" y="142" font-size="17" font-weight="400" fill="#454950">USART2 · 115200</text>
+<rect x="580" y="77" width="215" height="84" rx="9" fill="white" stroke="#202329" stroke-width="1.6"/>
+<text x="687" y="115" font-size="21" font-weight="600" fill="#202329">Speed control</text>
+<text x="687" y="142" font-size="17" font-weight="400" fill="#454950">Incremental PI</text>
+<rect x="860" y="77" width="240" height="84" rx="9" fill="#202329" stroke="#202329" stroke-width="1.6"/>
+<text x="980" y="115" font-size="21" font-weight="600" fill="white">Motor driver</text>
+<text x="980" y="142" font-size="17" font-weight="400" fill="#eceef1">TIM3 PWM + GPIO</text>
+<rect x="860" y="222" width="240" height="84" rx="9" fill="#202329" stroke="#202329" stroke-width="1.6"/>
+<text x="980" y="260" font-size="21" font-weight="600" fill="white">Wheel encoders</text>
+<text x="980" y="287" font-size="17" font-weight="400" fill="#eceef1">Pulse feedback</text>
+<rect x="580" y="222" width="215" height="84" rx="9" fill="white" stroke="#202329" stroke-width="1.6"/>
+<text x="687" y="260" font-size="21" font-weight="600" fill="#202329">Speed estimation</text>
+<text x="687" y="287" font-size="17" font-weight="400" fill="#454950">TIM1 + TIM2</text>
+<rect x="325" y="222" width="215" height="84" rx="9" fill="white" stroke="#202329" stroke-width="1.6"/>
+<text x="432" y="260" font-size="21" font-weight="600" fill="#202329">Wheel travel</text>
+<text x="432" y="287" font-size="17" font-weight="400" fill="#454950">Encoder_Task</text>
+<path d="M260 119H325" fill="none" stroke="#202329" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M540 119H580" fill="none" stroke="#202329" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M795 119H860" fill="none" stroke="#202329" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M980 161V222" fill="none" stroke="#202329" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M860 264H795" fill="none" stroke="#202329" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M688 222V161" fill="none" stroke="#202329" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M580 264H540" fill="none" stroke="#202329" stroke-width="2" marker-end="url(#tip)"/>
+<text x="753" y="198" font-size="16" font-weight="500" fill="#202329">Feedback</text>
+<text x="140" y="255" font-size="18" font-weight="600" fill="#202329">Serial format</text>
+<text x="140" y="282" font-size="17" font-weight="400" fill="#202329">8N1  ·  115200 baud</text>
+</g></svg>
