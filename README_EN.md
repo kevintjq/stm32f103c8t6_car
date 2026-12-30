@@ -14,7 +14,7 @@
   <a href="#getting-started">Getting started</a> ·
   <a href="#serial-protocol">Serial protocol</a> ·
   <a href="#repository-layout">Repository layout</a> ·
-  <a href="#limitations">Limitations</a> ·
+  <a href="#license">License</a> ·
   <a href="README.md">简体中文</a>
 </p>
 
@@ -44,7 +44,7 @@ cd stm32f103c8t6_car
 
 Open [stm32f103c8t6_car.ioc](stm32f103c8t6_car.ioc) in STM32CubeMX to inspect the peripherals. The configuration records CubeMX 6.12.0, STM32Cube FW_F1 V1.8.5 and MDK-ARM V5.32.
 
-**The clone lacks a ready-to-open Keil project.** The `MDK-ARM` Git reference has no submodule URL. Restore the original project or regenerate in a separate copy and reconcile the custom drivers, FreeRTOS configuration and encoder callback. Replacing the HAL driver can erase the counting logic.
+**The clone lacks a ready-to-open Keil project.** The `MDK-ARM` Git reference has no submodule URL. Restore the original project or regenerate in a separate copy and reconcile the custom drivers, FreeRTOS configuration and encoder callback.
 
 ## Serial protocol
 
@@ -71,8 +71,6 @@ Firmware compensates for right-wheel polarity. Calibrate the speed values on the
 | [`FreeRTOS/`](FreeRTOS/) | Kernel and scheduler configuration |
 | [`docs/`](docs/) | Chinese and English diagrams |
 
-## Limitations
+## License
 
-- **Link loss** · The firmware has no independent command timeout. The last speed targets may persist after disconnection. A zero target cannot replace an independent emergency stop.
-- **Frame alignment** · A non-digit clears a partial frame. There is no checksum, and a lost digit can misalign subsequent frames.
-- **Hardware and licensing** · No wiring diagram is included. Cross-check [main.h](Core/Inc/main.h), peripheral settings and the PCB. Third-party components retain their own licenses. There is no repository-wide license.
+Third-party components retain their own licenses. There is no repository-wide license.
